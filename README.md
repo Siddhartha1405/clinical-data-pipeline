@@ -1,5 +1,10 @@
 
 # AI-Powered Clinical Data Pipeline
+[![CI Build](https://github.com/Siddhartha1405/clinical-data-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/Siddhartha1405/clinical-data-pipeline/actions/workflows/ci.yml)
+![Java](https://img.shields.io/badge/Java-21-orange)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-Java-green)
+![Docker](https://img.shields.io/badge/Docker-Enabled-blue)
+![Claude AI](https://img.shields.io/badge/AI-Claude-orange)
 
 A Java and Spring Boot backend application that processes, classifies, and summarizes clinical documents using rule-based classification and Anthropic's Claude AI.
 
